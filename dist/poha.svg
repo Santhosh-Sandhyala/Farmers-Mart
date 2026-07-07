@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f8f4e8"/>
+  <circle cx="400" cy="300" r="220" fill="#e9d8b3"/>
+  <ellipse cx="400" cy="310" rx="180" ry="140" fill="#d8b36b"/>
+  <ellipse cx="400" cy="300" rx="145" ry="110" fill="#c08b2d"/>
+  <path d="M280 360c40 45 200 45 240 0" stroke="#8a5a14" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M290 240c30-50 60-70 110-70 60 0 90 30 120 80" stroke="#7a3f0d" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <text x="400" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="700" fill="#6b3f0f">Flattened Rice (Poha)</text>
+</svg>
